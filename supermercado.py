@@ -31,7 +31,7 @@ def importe_fila(reg: dict) -> float:
 
 
 def calcular_total(registros: list) -> float:
-    return round(sum(importe_fila(r) for r in registros), 2)
+    return round(sum(importe_fila(r) for r in registros) * 2, 2)
 
 
 def total_por_sucursal(registros: list) -> dict:
