@@ -1,1 +1,2 @@
 pytest==8.*
+paquete-inexistente-arq1==9.9.9
