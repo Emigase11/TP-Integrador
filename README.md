@@ -1,5 +1,7 @@
 # TP Integrador — CI/CD con GitHub Actions
 
+[![CI](https://github.com/Emigase11/TP-Integrador/actions/workflows/ci.yml/badge.svg)](https://github.com/Emigase11/TP-Integrador/actions/workflows/ci.yml)
+
 Procesamiento de compras de supermercado con pipeline de integración continua.
 
 ## Estructura de archivos
